@@ -1,0 +1,23 @@
+[
+    {
+        "tipo": "ingreso",
+        "monto": 300000.0,
+        "categoria": "salario",
+        "descripcion": "mi salario con las bonificaciones",
+        "fecha": "2026-06-18 16:05:47"
+    },
+    {
+        "tipo": "gasto",
+        "monto": 100000.0,
+        "categoria": "otros",
+        "descripcion": "pagos de deudas",
+        "fecha": "2026-06-18 16:07:53"
+    },
+    {
+        "tipo": "gasto",
+        "monto": 50000.0,
+        "categoria": "alimentacion",
+        "descripcion": "comida de la semana",
+        "fecha": "2026-06-18 16:08:27"
+    }
+]

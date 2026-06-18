@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+data/
+!data/.keep
+docs/capturas/*
+!docs/capturas/.keep
+.venv/
+venv/
+ENV/
+env/
+.env
